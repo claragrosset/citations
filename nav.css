@@ -1,0 +1,23 @@
+nav#panel{
+background:rgb(187, 135, 67) ;
+border: 2px solid rgb(237, 193, 237);
+max-width: max-content;
+position: fixed;
+bottom:1rem;
+left:1rem;
+display: flex;
+}
+nav#panel a{
+	color:rgb(66, 0, 124);
+	text-decoration: none;
+	padding: 0.5rem;
+}
+
+nav#panel a:hover{
+	background: grey;
+	color: #fff
+}
+
+nav#panel a:visited{
+	text-decoration: line-through;
+}
